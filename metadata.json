@@ -1,0 +1,8 @@
+
+{
+  "name": "Magic Interactive Christmas Tree",
+  "description": "A high-end 3D Christmas experience using Three.js and MediaPipe for hand gesture control. Transform particles between a tree, a scatter mode, and a photo focus mode using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
